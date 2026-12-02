@@ -182,5 +182,13 @@ function calculateRisk(){const a=Number(document.getElementById('account').value
 let demoBalance=10000;
 function placeDemo(){const amount=Number(document.getElementById('amount').value);const out=document.getElementById('demoResult');if(amount<=0||!Number.isFinite(amount)){out.textContent='Enter a valid virtual amount.';return}if(amount>demoBalance){out.textContent='Not enough virtual funds in your demo balance.';return}demoBalance-=amount;document.getElementById('balance').textContent='$'+demoBalance.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});out.textContent=`Simulated ${document.getElementById('orderType').value} order for ${document.getElementById('instrument').value}: $${amount.toFixed(2)} virtual funds allocated. Balance: $${demoBalance.toFixed(2)}.`;}
 </script>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js")
+      .catch(error => console.error(error));
+  });
+}
+</script>
 </body>
                                                                                                                                                                                                                                                                                                                                           </html>
