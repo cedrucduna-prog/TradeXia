@@ -1,9 +1,9 @@
 {
   "name": "TradeXia",
   "short_name": "TradeXia"
-  "start_url": "/tradexia/",
-"scope": "/tradexia/",
-  "display": "standalone",
+"start_url": "/TradeXia/",
+"scope": "/TradeXia/",
+"display": "standalone",
   "background_color": "#080d18",
   "theme_color": "#080d18",
   "description": "Understand the markets. Build your skills. Trade with a plan."
